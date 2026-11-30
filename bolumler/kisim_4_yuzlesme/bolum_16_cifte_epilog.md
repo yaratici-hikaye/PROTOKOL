@@ -29,16 +29,16 @@ Philip von Walburg sandalyesine yaslandı. Titreyen parmaklarıyla kadehini tutt
 
 Kendi atalarının yüzlerce yılda ordularla, altınla, rüşvetle, borç senetleriyle kurduğu o devasa piramit hâlâ ayaktaydı. Ama tabanındaki o küçük taş çekilmişti. İnsanlar ilk kez, tepedeki firavunlara sormadan birbirlerine değer transfer edebilmenin tadını almıştı.
 
-Philip pencereden göle baktı.  
-Hayatında ilk kez bir savaşı kaybetmişti.  
-Ve en acısı; savaşı kaybettiği kişi, bir zamanlar "kayıtlarda yoksan bir hiçsin" diyerek sokağa attığı kendi oğluydu.
+Philip von Walburg kadehini masaya bıraktı. Yüzünde bir yenilgi ifadesi yoktu; tam aksine, yaşlı bir satranç ustasının rakibinin acemice yaptığı bir hamleyi izlerken takındığı o soğuk, kibirli ifade vardı.
 
-Oğlunu bir hiç yapmıştı.  
-Oğlu ise onun tüm dünyasını alternatif bir hiçlikle tehdit eden bir efsaneye dönüşmüştü.
+"Oğlum bir para yarattığını sanıyor," dedi Philip, boş salona doğru mırıldanarak. "İnsanların bilgisayar piksellerine güvenip bizim bankalarımızı terk edeceğini sanıyor. Ne kadar naif... Para devlete aittir. Arkasında ordu olmayan hiçbir şey hayatta kalamaz."
 
-Philip kadehini hafifçe gökyüzüne kaldırdı, dudaklarından tek bir cümle döküldü:
+Philip arkasına yaslandı, gözlerini gölün puslu ufkuna dikti. 
 
-"Kazandın, hayalet."
+Henüz bilmiyordu. 
+Oğlunun yarattığı şeyin sıradan bir "para" değil; paradan çok daha büyük bir "güven protokolü" olduğunu ve asıl korkunun, bu sistemin kurumları gereksizleştirdiği gün başlayacağını çok geç anlayacaktı.
+
+"Henüz bitmedi Julian," diye fısıldadı Philip. "Oyun daha yeni başlıyor."
 
 ---
 
